@@ -13,9 +13,9 @@
 # Updated automatically by .github/workflows/build-kernel-znver4-lto.yml
 # from the latest stable CachyOS/linux release tag.
 %global _basekver 7.3
-%global _stablekver 7
-%global _cachyosrel 2
-%global _tag cachyos-7.3.7-2
+%global _stablekver 8
+%global _cachyosrel 1
+%global _tag cachyos-7.3.8-1
 %define _rpmver %{version}-%{release}
 %define _kver %{_rpmver}.%{_arch}
 
