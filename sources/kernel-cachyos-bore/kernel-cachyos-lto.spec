@@ -14,8 +14,8 @@
 # from the latest stable CachyOS/linux release tag.
 %global _basekver 7.4
 %global _stablekver 0
-%global _cachyosrel 1
-%global _tag cachyos-7.4.0-1
+%global _cachyosrel 2
+%global _tag cachyos-7.4.0-2
 %define _rpmver %{version}-%{release}
 %define _kver %{_rpmver}.%{_arch}
 
